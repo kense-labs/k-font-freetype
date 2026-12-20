@@ -1,7 +1,7 @@
 namespace font_freetype;
 
 import std;
-import .internal.core;
+import .internal.font_freetype_core;
 
 struct RasterBitmap {
     ok:     bool = false,
@@ -25,8 +25,8 @@ fn rasterize_glyph(glyph_id: i64, ppem: i64, subpixel: bool) -> RasterBitmap {
     if glyph_id == 0 {
         return RasterBitmap { ok: true, rc: 0, width: 0, height: 0, stride: 0, bytes: 0 };
     }
-    let w = core::scale_em(600, ppem);
-    let h = core::scale_em(800, ppem);
+    let w = font_freetype_core::scale_em(600, ppem);
+    let h = font_freetype_core::scale_em(800, ppem);
     let rw = if w < 1 { 1 } else { w };
     let rh = if h < 1 { 1 } else { h };
     let stride = if subpixel { rw * 3 } else { rw };
