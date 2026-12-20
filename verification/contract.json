@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 字形位图栅格化预算器，按字号、DPI 与灰度/子像素渲染模式计算位图宽高与像素缓冲字节数。",
+  "domain": "字号、DPI、渲染模式与字形索引共 48 组栅格化验证。",
+  "mutant": [
+    "    let stride = if subpixel { rw * 3 } else { rw };",
+    "    let stride = rw;"
+  ]
+}
