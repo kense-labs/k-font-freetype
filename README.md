@@ -1,6 +1,6 @@
 # k-font-freetype
 
-K1285 · 字形栅格化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1285 · 字形栅格化 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 字形位图栅格化预算器，按字号、DPI 与灰度/子像素渲染模式计算位图宽高与像素缓冲字节数。
 
@@ -11,7 +11,7 @@ K1285 · 字形栅格化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_freetype;`：
 
 ```sh
-k add kense-labs/k-font-freetype --version "^0.1.0"
+k add kense-labs/k-font-freetype --version "^0.1.1"
 k lock
 k audit
 ```
