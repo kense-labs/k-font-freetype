@@ -11,5 +11,8 @@ fn main() {
 
     let sp = font_freetype::rasterize_glyph(0, 16, false);
     assert(sp.ok && sp.bytes == 0);
+    assert(font_freetype::freetype_diagnostic(0) == "ok");
+    assert(font_freetype::freetype_diagnostic(1) == "invalid_glyph_or_ppem");
+    assert(font_freetype::freetype_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
