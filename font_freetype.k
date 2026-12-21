@@ -12,13 +12,13 @@ struct RasterBitmap {
     bytes:  i64  = 0,
 }
 
-fn freetype_diagnostic(rc: i64) -> const u8[:] {
+inline fn freetype_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_glyph_or_ppem"; }
     return "unknown_error";
 }
 
-fn rasterize_glyph(glyph_id: i64, ppem: i64, subpixel: bool) -> RasterBitmap {
+inline fn rasterize_glyph(glyph_id: i64, ppem: i64, subpixel: bool) -> RasterBitmap {
     if glyph_id < 0 || ppem < 6 || ppem > 256 {
         return RasterBitmap { ok: false, rc: 1, .. };
     }
